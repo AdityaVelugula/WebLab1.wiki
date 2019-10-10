@@ -18,5 +18,20 @@ The main objective of the assignment is to create a student portal with below re
 ## Workflow:
 
 ### SignUp
-* Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp.
+* Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id, Name and Number are used to register. 
+
+### SignIn
+* Existing user can Sign In using his credentials
+
+### Profile
+* User can find the student information like Name, Contact Information.
+
+### Books
+*By clicking on books option the user will be redirected to the UMKC book store.
+
+### Dashboard
+* User can navigate and all the courses registered by the students can be seen here. If required he can add more courses to it.
+
+### Calendar
+
 
