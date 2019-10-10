@@ -59,7 +59,7 @@ Videos related to the courses are displayed over here so that the student can na
 ## Conclusion:
 Creating a Student Portal helped us with getting a real time experience in creating a web application.
 
-## Video Link:
+## Video Link:https://youtu.be/QDUqaKhFYCA
 
 ## GitHub Link: https://github.com/AdityaVelugula/WebLab1
 
