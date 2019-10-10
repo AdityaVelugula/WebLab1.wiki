@@ -22,25 +22,25 @@ For designing Student Portal we have created a project in Angular CLI to generat
 ## Workflow:
 
 ### SignUp
-* Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id, Name and Number are used to register. 
+Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id, Name and Number are used to register. 
 
 ### SignIn
-* Once the user is registered then user can Sign In using his credentials
+Once the user is registered then user can Sign In using his credentials
 
 ### Profile
-* User can find the student information like Name ,Contact Information and Adsress.
+User can find the student information like Name ,Contact Information and Adsress.
 
 ### Books
-* By clicking on books option the user will be redirected to the UMKC book store.
+By clicking on books option the user will be redirected to the UMKC book store.
 
 ### Online Courses
-* All the available courses to register are available here for the user. 
+All the available courses to register are available here for the user. 
 
 ### Announcements:
-* There is a calendar provided here which helps in marking any announcements or tasks required for the student.
+There is a calendar provided here which helps in marking any announcements or tasks required for the student.
 
 ### Video Lessons:
-* Videos related to the courses are displayed over here so that the student can navigate to it easily for the reference. 
+Videos related to the courses are displayed over here so that the student can navigate to it easily for the reference. 
 
 ## Conclusion:
 Creating a Student Portal helped us with getting a real time experience in creating a web application.
