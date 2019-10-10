@@ -25,10 +25,10 @@ For designing Student Portal we have created a project in Angular CLI to generat
 * Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id, Name and Number are used to register. 
 
 ### SignIn
-* Existing user can Sign In using his credentials
+* Once the user is registered then user can Sign In using his credentials
 
 ### Profile
-* User can find the student information like Name, Contact Information.
+* User can find the student information like Name ,Contact Information and Adsress.
 
 ### Books
 * By clicking on books option the user will be redirected to the UMKC book store.
@@ -51,3 +51,5 @@ Creating a Student Portal helped us with getting a real time experience in creat
 ## GitHub Link: https://github.com/AdityaVelugula/WebLab1
 
 
+
+![Adi](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/trail_pic.jpg)
