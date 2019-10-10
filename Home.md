@@ -43,11 +43,11 @@ For designing Student Portal we have created a project in Angular CLI to generat
 * Students registered courses will be displayed here.
 
 
-## Conclusion
+## Conclusion:
 Creating a Student Portal helped us with getting a real time experience in creating a web application.
 
-### Video Link:
+## Video Link:
 
-### GitHub Link: https://github.com/AdityaVelugula/WebLab1
+## GitHub Link: https://github.com/AdityaVelugula/WebLab1
 
 
