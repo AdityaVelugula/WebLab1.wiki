@@ -24,7 +24,7 @@ For designing Student Portal we have created a project in Angular CLI to generat
 ### SignIn
 Once the user is registered then user can Sign In using his credentials
 
-![SignIn](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Login_I.jpeg)
+![SignIn](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/SSS.png)
 ![SignIn](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Login_C.jpeg)
 
 ### SignUp
