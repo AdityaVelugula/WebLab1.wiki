@@ -15,6 +15,10 @@ The main objective of the assignment is to create a student portal with below re
 * Features like Calendar, UMKC Bookstore and Students user followers are displayed.
 * Responsive images need to be created using CSS.
 
+## Approache:
+
+
+
 ## Workflow:
 
 ### SignUp
@@ -27,11 +31,25 @@ The main objective of the assignment is to create a student portal with below re
 * User can find the student information like Name, Contact Information.
 
 ### Books
-*By clicking on books option the user will be redirected to the UMKC book store.
+* By clicking on books option the user will be redirected to the UMKC book store.
 
 ### Dashboard
 * User can navigate and all the courses registered by the students can be seen here. If required he can add more courses to it.
 
 ### Calendar
+* All the marked dates will be displayed here.
+
+### Courses
+* Students registered courses will be displayed here.
+
+
+## Evaluation & Discussion
+
+
+## Conclusion
+
+### Video Link:
+
+### GitHub Link: 
 
 
