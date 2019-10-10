@@ -17,7 +17,7 @@ The main objective of the assignment is to create a student portal with below re
 
 ## Approache:
 
-
+For designing Student Portal we have created a project in Angular CLI to generate the components required for the portal.For the required features in the portal we have used components like html, CSS for responsive images, MongoDB for storing the data of users and type script for validations.
 
 ## Workflow:
 
@@ -43,13 +43,11 @@ The main objective of the assignment is to create a student portal with below re
 * Students registered courses will be displayed here.
 
 
-## Evaluation & Discussion
-
-
 ## Conclusion
+Creating a Student Portal helped us with getting a real time experience in creating a web application.
 
 ### Video Link:
 
-### GitHub Link: 
+### GitHub Link: https://github.com/AdityaVelugula/WebLab1
 
 
