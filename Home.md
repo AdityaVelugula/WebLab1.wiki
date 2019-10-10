@@ -33,15 +33,14 @@ For designing Student Portal we have created a project in Angular CLI to generat
 ### Books
 * By clicking on books option the user will be redirected to the UMKC book store.
 
-### Dashboard
-* User can navigate and all the courses registered by the students can be seen here. If required he can add more courses to it.
+### Online Courses
+* All the available courses to register are available here for the user. 
 
-### Calendar
-* All the marked dates will be displayed here.
+### Announcements:
+* There is a calendar provided here which helps in marking any announcements or tasks required for the student.
 
-### Courses
-* Students registered courses will be displayed here.
-
+### Video Lessons:
+* Videos related to the courses are displayed over here so that the student can navigate to it easily for the reference. 
 
 ## Conclusion:
 Creating a Student Portal helped us with getting a real time experience in creating a web application.
@@ -51,5 +50,3 @@ Creating a Student Portal helped us with getting a real time experience in creat
 ## GitHub Link: https://github.com/AdityaVelugula/WebLab1
 
 
-
-![Adi](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/trail_pic.jpg)
